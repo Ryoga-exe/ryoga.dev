@@ -1,5 +1,5 @@
-.cache
-yarn.lock
-package.json
-node_modules
-public
+dist/
+.astro/
+public/
+src/assets/
+package-lock.json
